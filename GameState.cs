@@ -1,36 +1,25 @@
-﻿using System;
-
-namespace YMH219_FlappyBird
+﻿namespace YMH219_FlappyBird
 {
     public class GameState
     {
-        public int Skor { get; private set; }
-        public int BoruHizi { get; set; }
-        public int YerCekimi { get; set; }
-        public bool OyunBasladiMi { get; set; }
-        public bool OyunBittiMi { get; set; }
-
-        public GameState()
-        {
-            Sifirla();
-        }
+        public int YerCekimi { get; set; } = 5;
+        public int BoruHizi { get; set; } = 6;
+        public int Skor { get; set; } = 0;
+        public int EnYuksekSkor { get; set; } = 0;
+        public bool OyunBasladi { get; set; } = false;
+        public bool OyunBitti { get; set; } = false;
+        public bool Boru1PuanVerdi { get; set; } = false;
+        public bool Boru2PuanVerdi { get; set; } = false;
 
         public void Sifirla()
         {
             Skor = 0;
+            YerCekimi = 5;
             BoruHizi = 6;
-            YerCekimi = 6;
-            OyunBasladiMi = false;
-            OyunBittiMi = false;
-        }
-
-        public void SkorArtir()
-        {
-            Skor++;
-            if (Skor % 7 == 0)
-            {
-                BoruHizi++;
-            }
+            OyunBasladi = false;
+            OyunBitti = false;
+            Boru1PuanVerdi = false;
+            Boru2PuanVerdi = false;
         }
     }
 }
