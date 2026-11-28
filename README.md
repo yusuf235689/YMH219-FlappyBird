@@ -26,5 +26,5 @@ Bu projede derste gördüğümüz olay yönetimi (Event Handling) ve nesne taban
 
 ## Ekran Görüntüleri
 <img width="787" height="594" alt="oyuniçi" src="https://github.com/user-attachments/assets/acb626b1-95ec-403a-84e7-69c8b0a57408" />
-<img width="787" height="593" alt="oyun" src="https://github.com/user-attachments/assets/fd87db4c-00f0-4e70-b880-b7887b117fe8" />
+<img width="783" height="586" alt="Ekran görüntüsü 2026-11-28 205413" src="https://github.com/user-attachments/assets/30c0ca36-4458-49f4-a374-551f89b398d9" />
 
